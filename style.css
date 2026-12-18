@@ -1,0 +1,19 @@
+.title {
+    text-align: center;
+    background-color: brown;
+}
+
+.menu {
+    background-color: rgb(148, 96, 0);
+}
+
+.menu li {
+    padding: 20px;
+    font-size: 26px;
+    color: white;
+}
+
+.menu li a {
+    text-decoration: none;
+    color: darkgrey;
+}
